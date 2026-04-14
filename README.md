@@ -1,5 +1,12 @@
 # Getting Started with Create React App
 
+npx create-react-app
+cd form_userinput
+
+npm install react-hook-form yup @hookform/resolvers axios
+
+  npm start
+
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 ## Available Scripts
@@ -68,3 +75,4 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+"# Task-2_Linkedin_Form_Validation_User_Input_Flow_Fronend_developer" 
